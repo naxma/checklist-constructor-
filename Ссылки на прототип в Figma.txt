@@ -1,0 +1,10 @@
+Кликабельный UI-прототип
+
+Сценарий преподавателя — создать, проверить и опубликовать чек-лист
+https://www.figma.com/proto/PQ10bm49nRpEpeENmmyH3q?node-id=1-101&starting-point-node-id=1-101
+
+Сценарий студента — пройти чек-лист и получить результат
+https://www.figma.com/proto/PQ10bm49nRpEpeENmmyH3q?node-id=1-403&starting-point-node-id=1-403
+
+Редактируемый макет
+https://www.figma.com/design/PQ10bm49nRpEpeENmmyH3q
